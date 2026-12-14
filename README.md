@@ -19,6 +19,12 @@ An audio player for the music files on your PC: several queues, playlists, an eq
 
 [Download](https://github.com/norfila/song-player/releases/latest) · [Source code](https://github.com/norfila/song-player) · [Website](https://norfila.com/apps/song-player/)
 
+### Photo Desk · Windows
+
+A photo viewer for your PC, for looking through a shoot and picking the best: stars and flags as in Lightroom, filters on any metadata, keywords and a map.
+
+[Download](https://github.com/norfila/photo-desk/releases/latest) · [Source code](https://github.com/norfila/photo-desk) · [Website](https://norfila.com/apps/photo-desk/)
+
 ## More
 
 All apps with screenshots and privacy policies are on [norfila.com](https://norfila.com). Found a bug or have an idea? Open an issue in the app's repository.
