@@ -29,7 +29,7 @@ A photo viewer for your PC, for looking through a shoot and picking the best: st
 
 Shows what changed in your projects since you last looked, for example when AI agents work in several of them at once. It only reads and never changes your files.
 
-[Download](https://github.com/norfila/change-watcher/releases/latest) · [Source code](https://github.com/norfila/change-watcher)
+[Download](https://github.com/norfila/change-watcher/releases/latest) · [Source code](https://github.com/norfila/change-watcher) · [Website](https://norfila.com/apps/change-watcher/)
 
 ## More
 
