@@ -7,29 +7,35 @@ What my apps have in common: Your files stay on your device, with no account and
 
 ## Apps
 
-### Local Gallery · Android
+### [Local Gallery](https://norfila.com/apps/local-gallery/) · Android
 
 A calm, fast gallery for the photos and videos on your phone: albums, a map, photos by country, and filters for rating, camera, date and GPS.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.norfila.gallery) · [APK download](https://github.com/norfila/local-gallery/releases/latest) · [Source code](https://github.com/norfila/local-gallery) · [Website](https://norfila.com/apps/local-gallery/)
+[Google Play Store](https://play.google.com/store/apps/details?id=com.norfila.gallery) · [Source code](https://github.com/norfila/local-gallery)
 
-### Song Player · Windows
+---
+
+### [Song Player](https://norfila.com/apps/song-player/) · Windows
 
 An audio player for the music files on your PC: several queues, playlists, an equalizer and listening statistics.
 
-[Download](https://github.com/norfila/song-player/releases/latest) · [Source code](https://github.com/norfila/song-player) · [Website](https://norfila.com/apps/song-player/)
+[Source code](https://github.com/norfila/song-player)
 
-### Photo Desk · Windows
+---
+
+### [Photo Desk](https://norfila.com/apps/photo-desk/) · Windows
 
 A photo viewer for your PC, for looking through a shoot and picking the best: stars and flags as in Lightroom, filters on any metadata, keywords and a map.
 
-[Download](https://github.com/norfila/photo-desk/releases/latest) · [Source code](https://github.com/norfila/photo-desk) · [Website](https://norfila.com/apps/photo-desk/)
+[Source code](https://github.com/norfila/photo-desk)
 
-### Change Watcher · Windows, macOS, Linux
+---
+
+### [Change Watcher](https://norfila.com/apps/change-watcher/) · Windows, macOS, Linux
 
 Shows what changed in your projects since you last looked, for example when AI agents work in several of them at once. It only reads and never changes your files.
 
-[Download](https://github.com/norfila/change-watcher/releases/latest) · [Source code](https://github.com/norfila/change-watcher) · [Website](https://norfila.com/apps/change-watcher/)
+[Source code](https://github.com/norfila/change-watcher)
 
 ## More
 
