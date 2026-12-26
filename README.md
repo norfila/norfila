@@ -25,7 +25,7 @@ A photo viewer for your PC, for looking through a shoot and picking the best: st
 
 [Download](https://github.com/norfila/photo-desk/releases/latest) · [Source code](https://github.com/norfila/photo-desk) · [Website](https://norfila.com/apps/photo-desk/)
 
-### Change Watcher · Windows
+### Change Watcher · Windows, macOS, Linux
 
 Shows what changed in your projects since you last looked, for example when AI agents work in several of them at once. It only reads and never changes your files.
 
