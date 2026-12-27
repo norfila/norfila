@@ -15,17 +15,17 @@ A calm, fast gallery for the photos and videos on your phone: albums, a map, pho
 
 ---
 
-### [Song Player](https://norfila.com/apps/song-player/) · Windows
+### [Song Player](https://norfila.com/apps/song-player/) · Windows, macOS, Linux
 
-An audio player for the music files on your PC: several queues, playlists, an equalizer and listening statistics.
+An audio player for the music files on your computer: several queues, playlists, an equalizer and listening statistics.
 
 [Source code](https://github.com/norfila/song-player)
 
 ---
 
-### [Photo Desk](https://norfila.com/apps/photo-desk/) · Windows
+### [Photo Desk](https://norfila.com/apps/photo-desk/) · Windows, macOS, Linux
 
-A photo viewer for your PC, for looking through a shoot and picking the best: stars and flags as in Lightroom, filters on any metadata, keywords and a map.
+A photo viewer for looking through a shoot and picking the best: stars and flags as in Lightroom, filters on any metadata, keywords and a map.
 
 [Source code](https://github.com/norfila/photo-desk)
 
